@@ -1,0 +1,64 @@
+
+# Parsing References
+
+- [PTAPG 1ed](https://dickgrune.com/Books/PTAPG_1st_Edition/BookBody.pdf)
+
+## LL etc
+- [2014: Adaptive LL(*) Parsing: The Power of Dynamic Analysis](https://www.antlr.org/papers/allstar-techreport.pdf)
+
+## SLR
+- slides on SLR table: https://www.cs.colostate.edu/~cs453/yr2014/Slides/12-LR0-SLR.ppt.pdf
+
+## LALR
+- wikipedia: https://en.wikipedia.org/wiki/LALR_parser
+- [DeRemer and Pennello 1982: Efficient Computation of LALR(1) Lookahead Sets](http://3e8.org/pub/scheme/doc/parsing/Efficient%20Computation%20of%20LALR%281%29%20Look-Ahead%20Sets.pdf)
+- LALR via "CLR": https://www.geeksforgeeks.org/parsing-set-3-slr-clr-and-lalr-parsers/
+
+## Scannerless GLR
+- wikipedia: https://en.wikipedia.org/wiki/Scannerless_parsing
+- Visser 1997: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.37.7828&rep=rep1&type=pdf
+- [Denny and Malloy 2010: IELR(1)](https://core.ac.uk/download/pdf/82047055.pdf) (diss)
+- [Denny 2010: PSLR(1): Pseudo-Scannerless Minimal LR(1) ....](https://tigerprints.clemson.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1519&context=all_dissertations) (~40pp)
+
+----
+# Examples
+
+## LR(1) but not LALR(1)
+
+```
+S → a E c
+  → a F d
+  → b F c
+  → b E d
+E → e
+F → e
+```
+
+The problematic state:
+```
+E → e. {c,d}
+F → e. {c,d}
+```
+
+## LALR(1) but not SLR
+
+```
+S → Aa | bAc | dc | bda
+A → d
+```
+
+Another:
+```
+S → AaAb | BbBa
+A → x
+B → x
+```
+(In the original example, I think `x` was epsilon instead. I believe this works too, though.)
+
+## SLR but not LR(0)
+
+```
+S → E
+E → 1 E
+E → 1
+```
