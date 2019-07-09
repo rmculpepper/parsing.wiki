@@ -6,13 +6,20 @@
 ## LL etc
 - [2014: Adaptive LL(*) Parsing: The Power of Dynamic Analysis](https://www.antlr.org/papers/allstar-techreport.pdf)
 
-## SLR
+## LL(0) and SLR
 - slides on SLR table: https://www.cs.colostate.edu/~cs453/yr2014/Slides/12-LR0-SLR.ppt.pdf
+- conflicts: https://gist.github.com/DmitrySoshnikov/b8639c2cc39f8dc9ba95
+- note about "lookahead": [Isn't an LR(0) parser using lookaheads as well?](https://stackoverflow.com/questions/29049554/)
+- helpful examples! : https://www.cs.bgu.ac.il/~comp151/wiki.files/ps6.html#sec-2
+- https://en.wikipedia.org/wiki/LR_parser#Constructing_LR(0)_parsing_tables
 
 ## LALR
 - wikipedia: https://en.wikipedia.org/wiki/LALR_parser
 - [DeRemer and Pennello 1982: Efficient Computation of LALR(1) Lookahead Sets](http://3e8.org/pub/scheme/doc/parsing/Efficient%20Computation%20of%20LALR%281%29%20Look-Ahead%20Sets.pdf)
 - LALR via "CLR": https://www.geeksforgeeks.org/parsing-set-3-slr-clr-and-lalr-parsers/
+- https://web.cs.dal.ca/~sjackson/lalr1.html
+
+## LR(1)
 
 ## Scannerless GLR
 - wikipedia: https://en.wikipedia.org/wiki/Scannerless_parsing
