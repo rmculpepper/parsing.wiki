@@ -69,3 +69,16 @@ S → E
 E → 1 E
 E → 1
 ```
+
+## LL(1) but not LALR(1)
+
+```
+S → ( X 
+S → E ] 
+S → F )
+X → E ) 
+X → F ]
+E → A
+F → A
+A → ε
+```
