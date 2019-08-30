@@ -5,6 +5,7 @@
 
 ## LL etc
 - [2014: Adaptive LL(*) Parsing: The Power of Dynamic Analysis](https://www.antlr.org/papers/allstar-techreport.pdf)
+- GLL combinators: https://github.com/djspiewak/gll-combinators
 
 ## LL(0) and SLR
 - slides on SLR table: https://www.cs.colostate.edu/~cs453/yr2014/Slides/12-LR0-SLR.ppt.pdf
@@ -20,6 +21,10 @@
 - https://web.cs.dal.ca/~sjackson/lalr1.html
 
 ## LR(1)
+
+## GLR, etc
+- GLR parsing algorithms (253pp): https://pdfs.semanticscholar.org/2ff7/4ea9a0147318bc19e30c6d0f72e29a5f92c3.pdf
+- slides on Tomita parser: https://user.phil.hhu.de/~kallmeyer/Parsing/Referat-Tomita.pdf
 
 ## Scannerless GLR
 - wikipedia: https://en.wikipedia.org/wiki/Scannerless_parsing
