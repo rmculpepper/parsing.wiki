@@ -32,6 +32,12 @@
 - [Denny and Malloy 2010: IELR(1)](https://core.ac.uk/download/pdf/82047055.pdf) (diss)
 - [Denny 2010: PSLR(1): Pseudo-Scannerless Minimal LR(1) ....](https://tigerprints.clemson.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1519&context=all_dissertations) (~40pp)
 
+## Other things to read
+
+- [Parsec: Direct style monadic parser combinators for the real world](https://www.microsoft.com/en-us/research/publication/parsec-direct-style-monadic-parser-combinators-for-the-real-world/?from=http%3A%2F%2Fresearch.microsoft.com%2Fpubs%2F65201%2Fparsec-paper-letter.pdf)
+- [One Parser to Rule Them All (Onward '15)](https://cdn.rawgit.com/iguana-parser/papers/master/onward15.pdf)
+- [Optimizing Parser Combinators](http://scg.unibe.ch/archive/papers/Kurs16a-Compiler.pdf) -- seems PEG-oriented
+
 ----
 # Examples
 
