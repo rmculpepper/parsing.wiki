@@ -37,6 +37,7 @@
 - [Parsec: Direct style monadic parser combinators for the real world](https://www.microsoft.com/en-us/research/publication/parsec-direct-style-monadic-parser-combinators-for-the-real-world/?from=http%3A%2F%2Fresearch.microsoft.com%2Fpubs%2F65201%2Fparsec-paper-letter.pdf)
 - [One Parser to Rule Them All (Onward '15)](https://cdn.rawgit.com/iguana-parser/papers/master/onward15.pdf)
 - [Optimizing Parser Combinators](http://scg.unibe.ch/archive/papers/Kurs16a-Compiler.pdf) -- seems PEG-oriented
+- [The Essence of LR Parsing (Sperber & Thiemann 1994)](https://www.researchgate.net/publication/2744031_The_essence_of_LR_parsing), [journal version](https://dl.acm.org/doi/10.1145/349214.349219)
 
 ----
 # Examples
